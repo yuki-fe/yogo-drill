@@ -1,0 +1,663 @@
+{
+ "checked_at": "2026-12-12T19:25:55+09:00",
+ "result_url": "https://github.com/yuki-fe/yogo-drill/blob/watch-results/watch.md",
+ "pages": 12,
+ "changes": [
+  {
+   "id": "mhlw-shinryo-r8",
+   "name": "厚生労働省 令和8年度診療報酬改定",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000188411_00074.html",
+   "sites": [
+    "iryo"
+   ],
+   "site_names": [
+    "医療事務用語ドリル"
+   ],
+   "found_at": "2026-12-11T18:59:04+09:00",
+   "added": [
+    "（６）",
+    "「「診療報酬における加算等の算定対象等となるバイオ後続品」について」の一部改正について",
+    "令和８年12月10日",
+    "保医発1210第１号",
+    "PDF［93KB］"
+   ],
+   "removed": [],
+   "added_n": 5,
+   "removed_n": 0
+  },
+  {
+   "id": "jdla-g",
+   "name": "JDLA ジェネラリスト検定",
+   "url": "https://www.jdla.org/certificate/general/",
+   "sites": [
+    "dl"
+   ],
+   "site_names": [
+    "ディープラーニング用語ドリル"
+   ],
+   "found_at": "2026-12-11T18:59:04+09:00",
+   "added": [
+    "試験回"
+   ],
+   "removed": [
+    "項目"
+   ],
+   "added_n": 1,
+   "removed_n": 1
+  },
+  {
+   "id": "jdla-g",
+   "name": "JDLA ジェネラリスト検定",
+   "url": "https://www.jdla.org/certificate/general/",
+   "sites": [
+    "dl"
+   ],
+   "site_names": [
+    "ディープラーニング用語ドリル"
+   ],
+   "found_at": "2026-12-09T13:33:51+09:00",
+   "added": [
+    "横にスクロールできます →",
+    "2027年 G検定 試験日程",
+    "項目",
+    "G2027#1",
+    "G2027#2",
+    "G2027#3",
+    "G2027#4",
+    "G2027#5"
+   ],
+   "removed": [
+    "2026年試験日程",
+    "2026年はオンライン試験(年6回)と会場試験(年3回)を実施いたします。",
+    "開催回",
+    "G2026#1",
+    "2026年1月10日(土)",
+    "2025年11月14日(金)〜",
+    "2025年12月26日(金)",
+    "2025年11月14日(金) 〜"
+   ],
+   "added_n": 53,
+   "removed_n": 52
+  },
+  {
+   "id": "mhlw-shinryo-r8",
+   "name": "厚生労働省 令和8年度診療報酬改定",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000188411_00074.html",
+   "sites": [
+    "iryo"
+   ],
+   "site_names": [
+    "医療事務用語ドリル"
+   ],
+   "found_at": "2026-12-07T10:44:52+09:00",
+   "added": [
+    "デペモキマブ（遺伝子組換え）製剤に係る最適使用推進ガイドラインの策定に伴う留意事項の一部改正について",
+    "令和８年12月４日",
+    "保医発1204第１号",
+    "PDF［675KB］"
+   ],
+   "removed": [],
+   "added_n": 4,
+   "removed_n": 0
+  },
+  {
+   "id": "guga-genai",
+   "name": "生成AIパスポート（GUGA）",
+   "url": "https://guga.or.jp/generativeaiexam/",
+   "sites": [
+    "genai"
+   ],
+   "site_names": [
+    "生成AI用語ドリル"
+   ],
+   "found_at": "2026-12-05T11:16:27+09:00",
+   "added": [
+    "さあ、あなたもAI活用レベルを証明し、",
+    "すべての社会人に",
+    "AIを学んでほしい理由",
+    "日本は本気で AI活用を推進している",
+    "2025年9月に「人工知能関連技術の研究開発及び活用の推進に関する法律（AI法）」が全面施行。その後の計画では「すべての国民のAIリテラシー向上」が言及されるなど、日本は人とAIが協働する社会に向けた歩みを進めています。",
+    "組織はAIを前提とした 変革フェーズへ",
+    "総務省が公表した「令和8年版情報通信白書」によると、生成AIを業務で利用している割合は86.4%という結果に。さらには、AIを前提として業務プロセス・ビジネスモデルの変革と新たな価値創造を目指すAX（AIトランスフォーメーション）の推進が求",
+    "AI活用のリスク予防が さらに重要に"
+   ],
+   "removed": [
+    "さあ、あなたも生成AI活用レベルを証明し、",
+    "生成AI活用スキルが、",
+    "すべてのビジネスパーソンに",
+    "求められるワケ",
+    "日本は本気で 生成AI活用を推進している",
+    "2025年9月に「人工知能関連技術の研究開発及び活用の推進に関する法律（AI法）」が全面施行。その後、「世界で最もAIを開発・活用しやすい国」を目指す計画を策定するなど、日本は人とAIが協働する社会に向けた歩みを進めています。",
+    "企業は生成AI人材を",
+    "求めている 求めている"
+   ],
+   "added_n": 86,
+   "removed_n": 61
+  },
+  {
+   "id": "mhlw-shinryo-r8",
+   "name": "厚生労働省 令和8年度診療報酬改定",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000188411_00074.html",
+   "sites": [
+    "iryo"
+   ],
+   "site_names": [
+    "医療事務用語ドリル"
+   ],
+   "found_at": "2026-12-04T05:26:28+09:00",
+   "added": [
+    "29",
+    "厚生労働省告示第404号",
+    "30",
+    "令和８年12月３日",
+    "保医発1203第１号"
+   ],
+   "removed": [],
+   "added_n": 5,
+   "removed_n": 0
+  },
+  {
+   "id": "mhlw-shinryo-r8",
+   "name": "厚生労働省 令和8年度診療報酬改定",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000188411_00074.html",
+   "sites": [
+    "iryo"
+   ],
+   "site_names": [
+    "医療事務用語ドリル"
+   ],
+   "found_at": "2026-12-01T18:16:23+09:00",
+   "added": [
+    "27",
+    "令和８年11月30日",
+    "厚生労働省告示第401号",
+    "28",
+    "保医発1130第４号",
+    "PDF［209KB］",
+    "厚生労働省告示第403号",
+    "PDF［66KB］"
+   ],
+   "removed": [],
+   "added_n": 13,
+   "removed_n": 0
+  },
+  {
+   "id": "guga-genai",
+   "name": "生成AIパスポート（GUGA）",
+   "url": "https://guga.or.jp/generativeaiexam/",
+   "sites": [
+    "genai"
+   ],
+   "site_names": [
+    "生成AI用語ドリル"
+   ],
+   "found_at": "2026-11-30T10:48:57+09:00",
+   "added": [],
+   "removed": [
+    "※予約受付中"
+   ],
+   "added_n": 0,
+   "removed_n": 1
+  },
+  {
+   "id": "kentei-boki2",
+   "name": "商工会議所 簿記 2級",
+   "url": "https://www.kentei.ne.jp/bookkeeping/class2",
+   "sites": [
+    "boki"
+   ],
+   "site_names": [
+    "簿記用語ドリル"
+   ],
+   "found_at": "2026-11-27T11:40:17+09:00",
+   "added": [
+    "2026.11.27",
+    "「応援メッセージ 駒澤大学 経済学部商学科 教授 経理研究所 所長 石川祐二さん」を掲載しました"
+   ],
+   "removed": [
+    "2026.11.13",
+    "第174回簿記検定試験に関するお問い合わせについて"
+   ],
+   "added_n": 2,
+   "removed_n": 2
+  },
+  {
+   "id": "kentei-boki3",
+   "name": "商工会議所 簿記 3級",
+   "url": "https://www.kentei.ne.jp/bookkeeping/class3",
+   "sites": [
+    "boki"
+   ],
+   "site_names": [
+    "簿記用語ドリル"
+   ],
+   "found_at": "2026-11-27T11:40:17+09:00",
+   "added": [
+    "2026.11.27",
+    "「応援メッセージ 駒澤大学 経済学部商学科 教授 経理研究所 所長 石川祐二さん」を掲載しました"
+   ],
+   "removed": [
+    "2026.11.13",
+    "第174回簿記検定試験に関するお問い合わせについて"
+   ],
+   "added_n": 2,
+   "removed_n": 2
+  },
+  {
+   "id": "kentei-boki",
+   "name": "商工会議所 簿記",
+   "url": "https://www.kentei.ne.jp/bookkeeping",
+   "sites": [
+    "boki"
+   ],
+   "site_names": [
+    "簿記用語ドリル"
+   ],
+   "found_at": "2026-11-27T11:40:17+09:00",
+   "added": [
+    "2026.11.27",
+    "「応援メッセージ 駒澤大学 経済学部商学科 教授 経理研究所 所長 石川祐二さん」を掲載しました"
+   ],
+   "removed": [
+    "2026.9.25",
+    "【重要】2027年度以降の日商簿記３級試験問題の配点について"
+   ],
+   "added_n": 2,
+   "removed_n": 2
+  },
+  {
+   "id": "kentei-boki",
+   "name": "商工会議所 簿記",
+   "url": "https://www.kentei.ne.jp/bookkeeping",
+   "sites": [
+    "boki"
+   ],
+   "site_names": [
+    "簿記用語ドリル"
+   ],
+   "found_at": "2026-11-26T11:40:01+09:00",
+   "added": [
+    "2026.11.25",
+    "日商簿記3級2級1級の対策講座を完全無料で提供！最短合格を目指せるFINACラーニング（旧CPAラーニング）"
+   ],
+   "removed": [
+    "2023.4.14",
+    "日商簿記3級2級1級の対策講座を完全無料で提供！最短合格を目指せるCPAラーニング"
+   ],
+   "added_n": 2,
+   "removed_n": 2
+  },
+  {
+   "id": "guga-genai",
+   "name": "生成AIパスポート（GUGA）",
+   "url": "https://guga.or.jp/generativeaiexam/",
+   "sites": [
+    "genai"
+   ],
+   "site_names": [
+    "生成AI用語ドリル"
+   ],
+   "found_at": "2026-11-26T11:40:01+09:00",
+   "added": [
+    "2027年試験シラバス対応準備中"
+   ],
+   "removed": [],
+   "added_n": 1,
+   "removed_n": 0
+  },
+  {
+   "id": "jdla-g",
+   "name": "JDLA ジェネラリスト検定",
+   "url": "https://www.jdla.org/certificate/general/",
+   "sites": [
+    "dl"
+   ],
+   "site_names": [
+    "ディープラーニング用語ドリル"
+   ],
+   "found_at": "2026-11-25T12:23:31+09:00",
+   "added": [
+    "2026-11-24",
+    "「2026年 第6回 G検定（ジェネラリスト検定）」オンライン試験の開催結果を発表（17,717名が受験し、13,805名が合格）"
+   ],
+   "removed": [
+    "2026-09-11",
+    "「2026年 第6回 G検定（ジェネラリスト検定）」受験申込開始のお知らせ"
+   ],
+   "added_n": 2,
+   "removed_n": 2
+  },
+  {
+   "id": "kentei-boki2",
+   "name": "商工会議所 簿記 2級",
+   "url": "https://www.kentei.ne.jp/bookkeeping/class2",
+   "sites": [
+    "boki"
+   ],
+   "site_names": [
+    "簿記用語ドリル"
+   ],
+   "found_at": "2026-11-20T10:40:22+09:00",
+   "added": [
+    "2027年度試験日程カレンダー"
+   ],
+   "removed": [],
+   "added_n": 1,
+   "removed_n": 0
+  },
+  {
+   "id": "kentei-boki3",
+   "name": "商工会議所 簿記 3級",
+   "url": "https://www.kentei.ne.jp/bookkeeping/class3",
+   "sites": [
+    "boki"
+   ],
+   "site_names": [
+    "簿記用語ドリル"
+   ],
+   "found_at": "2026-11-20T10:40:22+09:00",
+   "added": [
+    "2027年度試験日程カレンダー"
+   ],
+   "removed": [],
+   "added_n": 1,
+   "removed_n": 0
+  },
+  {
+   "id": "kentei-boki",
+   "name": "商工会議所 簿記",
+   "url": "https://www.kentei.ne.jp/bookkeeping",
+   "sites": [
+    "boki"
+   ],
+   "site_names": [
+    "簿記用語ドリル"
+   ],
+   "found_at": "2026-11-20T10:40:22+09:00",
+   "added": [
+    "2027年度試験日程カレンダー"
+   ],
+   "removed": [],
+   "added_n": 1,
+   "removed_n": 0
+  },
+  {
+   "id": "mhlw-shinryo-r8",
+   "name": "厚生労働省 令和8年度診療報酬改定",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000188411_00074.html",
+   "sites": [
+    "iryo"
+   ],
+   "site_names": [
+    "医療事務用語ドリル"
+   ],
+   "found_at": "2026-11-17T11:46:49+09:00",
+   "added": [
+    "令和８年11月16日",
+    "保医発1116第４号",
+    "PDF［329KB］"
+   ],
+   "removed": [],
+   "added_n": 3,
+   "removed_n": 0
+  },
+  {
+   "id": "kentei-boki2",
+   "name": "商工会議所 簿記 2級",
+   "url": "https://www.kentei.ne.jp/bookkeeping/class2",
+   "sites": [
+    "boki"
+   ],
+   "site_names": [
+    "簿記用語ドリル"
+   ],
+   "found_at": "2026-11-17T11:46:49+09:00",
+   "added": [
+    "2026.11.16",
+    "「応援メッセージ 麗澤大学経営学部 大学院経済研究科 教授 倍和博さん」を掲載しました",
+    "【日商簿記検定試験（２級・３級）ネット試験】受験者データを掲載しました（2026年４月～９月）"
+   ],
+   "removed": [
+    "2026.10.21",
+    "第174回簿記検定試験（11月15日施行）の申込受付は終了いたしました",
+    "2026.10.15",
+    "「応援メッセージ 作家 公認会計士 田中靖浩さん」を掲載しました"
+   ],
+   "added_n": 3,
+   "removed_n": 4
+  },
+  {
+   "id": "kentei-boki3",
+   "name": "商工会議所 簿記 3級",
+   "url": "https://www.kentei.ne.jp/bookkeeping/class3",
+   "sites": [
+    "boki"
+   ],
+   "site_names": [
+    "簿記用語ドリル"
+   ],
+   "found_at": "2026-11-17T11:46:49+09:00",
+   "added": [
+    "2026.11.16",
+    "「応援メッセージ 麗澤大学経営学部 大学院経済研究科 教授 倍和博さん」を掲載しました",
+    "【日商簿記検定試験（２級・３級）ネット試験】受験者データを掲載しました（2026年４月～９月）"
+   ],
+   "removed": [
+    "2026.10.21",
+    "第174回簿記検定試験（11月15日施行）の申込受付は終了いたしました",
+    "2026.10.15",
+    "「応援メッセージ 作家 公認会計士 田中靖浩さん」を掲載しました"
+   ],
+   "added_n": 3,
+   "removed_n": 4
+  },
+  {
+   "id": "kentei-boki",
+   "name": "商工会議所 簿記",
+   "url": "https://www.kentei.ne.jp/bookkeeping",
+   "sites": [
+    "boki"
+   ],
+   "site_names": [
+    "簿記用語ドリル"
+   ],
+   "found_at": "2026-11-17T11:46:49+09:00",
+   "added": [
+    "2026.11.16",
+    "「応援メッセージ 麗澤大学経営学部 大学院経済研究科 教授 倍和博さん」を掲載しました",
+    "【日商簿記検定試験（２級・３級）ネット試験】受験者データを掲載しました（2026年４月～９月）"
+   ],
+   "removed": [
+    "第174回簿記検定試験（11月15日施行）の申込方法のご案内",
+    "2026.8.17",
+    "第３回全国高等学校日商簿記選手権大会（日商簿記甲子園）を開催しました"
+   ],
+   "added_n": 3,
+   "removed_n": 3
+  },
+  {
+   "id": "kentei-boki2",
+   "name": "商工会議所 簿記 2級",
+   "url": "https://www.kentei.ne.jp/bookkeeping/class2",
+   "sites": [
+    "boki"
+   ],
+   "site_names": [
+    "簿記用語ドリル"
+   ],
+   "found_at": "2026-11-16T08:46:46+09:00",
+   "added": [
+    "2026.11.15",
+    "【第174回簿記検定試験】１級の問題を公開しました",
+    "第174回簿記検定試験を受験された皆さまへ"
+   ],
+   "removed": [
+    "2026.10.9",
+    "「輝く資格取得者 その32 橋本健之介さん（フリーランス薬剤師）」を掲載しました",
+    "日商簿記－１グランプリ2026エントリー受付開始"
+   ],
+   "added_n": 3,
+   "removed_n": 3
+  },
+  {
+   "id": "kentei-boki3",
+   "name": "商工会議所 簿記 3級",
+   "url": "https://www.kentei.ne.jp/bookkeeping/class3",
+   "sites": [
+    "boki"
+   ],
+   "site_names": [
+    "簿記用語ドリル"
+   ],
+   "found_at": "2026-11-16T08:46:46+09:00",
+   "added": [
+    "2026.11.15",
+    "【第174回簿記検定試験】１級の問題を公開しました",
+    "第174回簿記検定試験を受験された皆さまへ"
+   ],
+   "removed": [
+    "2026.10.9",
+    "「輝く資格取得者 その32 橋本健之介さん（フリーランス薬剤師）」を掲載しました",
+    "日商簿記－１グランプリ2026エントリー受付開始"
+   ],
+   "added_n": 3,
+   "removed_n": 3
+  },
+  {
+   "id": "kentei-boki",
+   "name": "商工会議所 簿記",
+   "url": "https://www.kentei.ne.jp/bookkeeping",
+   "sites": [
+    "boki"
+   ],
+   "site_names": [
+    "簿記用語ドリル"
+   ],
+   "found_at": "2026-11-16T08:46:46+09:00",
+   "added": [
+    "2026.11.15",
+    "【第174回簿記検定試験】１級の問題を公開しました",
+    "第174回簿記検定試験を受験された皆さまへ"
+   ],
+   "removed": [
+    "2026.8.12",
+    "【第173回簿記検定試験（１級）】受験者データを掲載しました",
+    "【第173回簿記検定試験】出題の意図・講評を掲載しました"
+   ],
+   "added_n": 3,
+   "removed_n": 3
+  },
+  {
+   "id": "mhlw-shinryo-r8",
+   "name": "厚生労働省 令和8年度診療報酬改定",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000188411_00074.html",
+   "sites": [
+    "iryo"
+   ],
+   "site_names": [
+    "医療事務用語ドリル"
+   ],
+   "found_at": "2026-11-14T09:41:28+09:00",
+   "added": [
+    "令和８年11月12日",
+    "厚生労働省告示第391号",
+    "PDF［446KB］",
+    "保医発1112第２号",
+    "PDF［696KB］",
+    "保医発1112第３号",
+    "PDF［456KB］",
+    "Excel［48KB］"
+   ],
+   "removed": [],
+   "added_n": 24,
+   "removed_n": 0
+  },
+  {
+   "id": "kentei-boki2",
+   "name": "商工会議所 簿記 2級",
+   "url": "https://www.kentei.ne.jp/bookkeeping/class2",
+   "sites": [
+    "boki"
+   ],
+   "site_names": [
+    "簿記用語ドリル"
+   ],
+   "found_at": "2026-11-14T09:41:28+09:00",
+   "added": [
+    "2026.11.13",
+    "第174回簿記検定試験に関するお問い合わせについて"
+   ],
+   "removed": [
+    "2026.9.25",
+    "【重要】2027年度以降の日商簿記３級試験問題の配点について"
+   ],
+   "added_n": 2,
+   "removed_n": 2
+  },
+  {
+   "id": "kentei-boki3",
+   "name": "商工会議所 簿記 3級",
+   "url": "https://www.kentei.ne.jp/bookkeeping/class3",
+   "sites": [
+    "boki"
+   ],
+   "site_names": [
+    "簿記用語ドリル"
+   ],
+   "found_at": "2026-11-14T09:41:28+09:00",
+   "added": [
+    "2026.11.13",
+    "第174回簿記検定試験に関するお問い合わせについて"
+   ],
+   "removed": [
+    "2026.9.25",
+    "【重要】2027年度以降の日商簿記３級試験問題の配点について"
+   ],
+   "added_n": 2,
+   "removed_n": 2
+  },
+  {
+   "id": "kentei-boki",
+   "name": "商工会議所 簿記",
+   "url": "https://www.kentei.ne.jp/bookkeeping",
+   "sites": [
+    "boki"
+   ],
+   "site_names": [
+    "簿記用語ドリル"
+   ],
+   "found_at": "2026-11-14T09:41:28+09:00",
+   "added": [
+    "2026.11.13",
+    "第174回簿記検定試験に関するお問い合わせについて"
+   ],
+   "removed": [
+    "【日商簿記検定試験（２級・３級）ネット試験】受験者データを掲載しました（2026年４月～６月）"
+   ],
+   "added_n": 2,
+   "removed_n": 1
+  },
+  {
+   "id": "jdla-g",
+   "name": "JDLA ジェネラリスト検定",
+   "url": "https://www.jdla.org/certificate/general/",
+   "sites": [
+    "dl"
+   ],
+   "site_names": [
+    "ディープラーニング用語ドリル"
+   ],
+   "found_at": "2026-11-14T09:41:28+09:00",
+   "added": [
+    "2026-11-13",
+    "「2027年 第1回 G検定（ジェネラリスト検定）」受験申込開始のお知らせ"
+   ],
+   "removed": [
+    "G検定（ジェネラリスト検定）2027年の年間開催スケジュールを発表"
+   ],
+   "added_n": 2,
+   "removed_n": 1
+  }
+ ],
+ "errors": []
+}
